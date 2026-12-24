@@ -1,0 +1,24 @@
+{
+  "name": "@pen-fight/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "sync": "node scripts/sync-configs.mjs",
+    "build": "node scripts/sync-configs.mjs && tsc -p tsconfig.json",
+    "typecheck": "node scripts/sync-configs.mjs && tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.6"
+  }
+}

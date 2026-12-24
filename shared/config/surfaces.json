@@ -1,0 +1,248 @@
+[
+  {
+    "id": "wooden-desk",
+    "name": "Wooden Desk",
+    "tagline": "Classic classroom oak with a spiral notebook obstacle.",
+    "friction": 0.045,
+    "angularDamping": 0.05,
+    "bounce": 0.65,
+    "soundProfile": "wood",
+    "visuals": {
+      "baseColor": "#c9965b",
+      "secondaryColor": "#b47f45",
+      "accentColor": "#7c4e24",
+      "borderColor": "#5c3718",
+      "pattern": "wood"
+    },
+    "features": [
+      {
+        "type": "obstacle",
+        "id": "spiral-notebook",
+        "label": "Notebook",
+        "x": 0.78,
+        "y": 0.24,
+        "width": 0.16,
+        "height": 0.20,
+        "angle": -0.18,
+        "restitution": 0.55,
+        "visual": "notebook"
+      }
+    ]
+  },
+  {
+    "id": "glass-table",
+    "name": "Glass Table",
+    "tagline": "Slick tempered glass. One tap sends pens gliding.",
+    "friction": 0.018,
+    "angularDamping": 0.022,
+    "bounce": 0.85,
+    "soundProfile": "glass",
+    "visuals": {
+      "baseColor": "#d7eff4",
+      "secondaryColor": "#b8e0ea",
+      "accentColor": "#ffffff",
+      "borderColor": "#6da2b2",
+      "pattern": "glass"
+    },
+    "features": []
+  },
+  {
+    "id": "classroom-bench",
+    "name": "Classroom Bench",
+    "tagline": "Two timber planks with a dangerous center gap!",
+    "friction": 0.055,
+    "angularDamping": 0.058,
+    "bounce": 0.60,
+    "soundProfile": "wood",
+    "visuals": {
+      "baseColor": "#a87643",
+      "secondaryColor": "#8f5f32",
+      "accentColor": "#59381a",
+      "borderColor": "#452910",
+      "pattern": "planks"
+    },
+    "features": [
+      {
+        "type": "gap",
+        "id": "plank-gap",
+        "label": "Center Gap",
+        "x": 0.50,
+        "y": 0.50,
+        "width": 0.62,
+        "height": 0.075,
+        "angle": 0,
+        "visual": "gap"
+      }
+    ]
+  },
+  {
+    "id": "marble",
+    "name": "Marble Slab",
+    "tagline": "Polished veined stone with crisp, fast rebounds.",
+    "friction": 0.022,
+    "angularDamping": 0.025,
+    "bounce": 0.88,
+    "soundProfile": "stone",
+    "visuals": {
+      "baseColor": "#eceae4",
+      "secondaryColor": "#d5d2c9",
+      "accentColor": "#9d9a91",
+      "borderColor": "#78756d",
+      "pattern": "marble"
+    },
+    "features": []
+  },
+  {
+    "id": "carpet",
+    "name": "Woven Carpet",
+    "tagline": "Heavy fabric drag. You need full power to push rivals.",
+    "friction": 0.115,
+    "angularDamping": 0.125,
+    "bounce": 0.30,
+    "soundProfile": "soft",
+    "visuals": {
+      "baseColor": "#7a3b42",
+      "secondaryColor": "#632e34",
+      "accentColor": "#965159",
+      "borderColor": "#471e23",
+      "pattern": "carpet"
+    },
+    "features": []
+  },
+  {
+    "id": "chalkboard",
+    "name": "Chalkboard",
+    "tagline": "Dusty slate with a wooden felt eraser in play.",
+    "friction": 0.068,
+    "angularDamping": 0.072,
+    "bounce": 0.52,
+    "soundProfile": "chalk",
+    "visuals": {
+      "baseColor": "#274736",
+      "secondaryColor": "#1f3a2c",
+      "accentColor": "#d8e6dd",
+      "borderColor": "#8b5a2b",
+      "pattern": "chalkboard"
+    },
+    "features": [
+      {
+        "type": "obstacle",
+        "id": "chalk-eraser",
+        "label": "Chalk Duster",
+        "x": 0.24,
+        "y": 0.72,
+        "width": 0.14,
+        "height": 0.08,
+        "angle": 0.35,
+        "restitution": 0.40,
+        "visual": "eraser"
+      }
+    ]
+  },
+  {
+    "id": "plastic-table",
+    "name": "Plastic Table",
+    "tagline": "Cafeteria folding table with springy, lively kicks.",
+    "friction": 0.036,
+    "angularDamping": 0.04,
+    "bounce": 0.78,
+    "soundProfile": "plastic",
+    "visuals": {
+      "baseColor": "#dfe5ec",
+      "secondaryColor": "#cbd4df",
+      "accentColor": "#9aa8b8",
+      "borderColor": "#6f7f91",
+      "pattern": "plastic"
+    },
+    "features": []
+  },
+  {
+    "id": "metal-tray",
+    "name": "Metal Tray",
+    "tagline": "Brushed steel with partial side bumpers — aim for the open gaps!",
+    "friction": 0.025,
+    "angularDamping": 0.028,
+    "bounce": 0.92,
+    "soundProfile": "metal",
+    "visuals": {
+      "baseColor": "#aeb8c2",
+      "secondaryColor": "#95a1ad",
+      "accentColor": "#dce3ea",
+      "borderColor": "#5e6a75",
+      "pattern": "metal"
+    },
+    "features": [
+      {
+        "type": "obstacle",
+        "id": "tray-bumper-left",
+        "label": "Raised Rim",
+        "x": 0.025,
+        "y": 0.50,
+        "width": 0.032,
+        "height": 0.42,
+        "angle": 0,
+        "restitution": 0.92,
+        "visual": "metal-rim"
+      },
+      {
+        "type": "obstacle",
+        "id": "tray-bumper-right",
+        "label": "Raised Rim",
+        "x": 0.975,
+        "y": 0.50,
+        "width": 0.032,
+        "height": 0.42,
+        "angle": 0,
+        "restitution": 0.92,
+        "visual": "metal-rim"
+      }
+    ]
+  },
+  {
+    "id": "ice",
+    "name": "Frozen Ice",
+    "tagline": "Glacial slab with a slick melt patch in the middle.",
+    "friction": 0.011,
+    "angularDamping": 0.013,
+    "bounce": 0.80,
+    "soundProfile": "glass",
+    "visuals": {
+      "baseColor": "#c9ecfa",
+      "secondaryColor": "#a9dff5",
+      "accentColor": "#f2fbff",
+      "borderColor": "#5ca3c4",
+      "pattern": "ice"
+    },
+    "features": [
+      {
+        "type": "slippery",
+        "id": "melt-patch",
+        "label": "Melt Patch",
+        "x": 0.50,
+        "y": 0.50,
+        "width": 0.34,
+        "height": 0.28,
+        "angle": 0.2,
+        "frictionMultiplier": 0.25,
+        "visual": "slippery-ice"
+      }
+    ]
+  },
+  {
+    "id": "rough-concrete",
+    "name": "Rough Concrete",
+    "tagline": "Gritty courtyard stone that eats momentum fast.",
+    "friction": 0.095,
+    "angularDamping": 0.105,
+    "bounce": 0.42,
+    "soundProfile": "stone",
+    "visuals": {
+      "baseColor": "#8d8f8b",
+      "secondaryColor": "#777975",
+      "accentColor": "#a8aaa6",
+      "borderColor": "#535552",
+      "pattern": "concrete"
+    },
+    "features": []
+  }
+]

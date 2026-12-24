@@ -1,0 +1,26 @@
+{
+  "name": "pen-fight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pen Fight - Classic top-down school-desk multiplayer game (Offline & Online PWA)",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace=shared run build",
+    "build:client": "npm --workspace=client run build",
+    "build:server": "npm --workspace=server run build",
+    "build": "npm run build:shared && npm run build:client && npm run build:server",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "start": "npm --workspace=server run start",
+    "test": "vitest run",
+    "typecheck": "npm --workspace=shared run typecheck && npm --workspace=server run typecheck && npm --workspace=client run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
